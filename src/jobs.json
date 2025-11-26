@@ -1,0 +1,46 @@
+{
+  "jobs": [
+    {
+      "id": "6",
+      "title": "Vue Native Developer",
+      "type": "Full-Time",
+      "description": "Join our team as a Front-End Developer in beautiful Portland, OR. We are looking for a skilled and enthusiastic individual to help us create innovative web solutions. Competitive salary and great benefits package available.",
+      "location": "Portland, OR",
+      "salary": "$100K - $110K",
+      "company": {
+        "name": "Port Solutions INC",
+        "description": "Port Solutions is a leading technology company specializing in software development and digital marketing. We are committed to providing our clients with cutting-edge solutions and our employees with a supportive and rewarding work environment.",
+        "contactEmail": "contact@ipsumlorem.com",
+        "contactPhone": "555-555-5555"
+      }
+    },
+    {
+      "id": "db63",
+      "title": "Frontend Junior Developer",
+      "type": "Remote",
+      "description": "Become nex lever alpha front end developer",
+      "location": "Zagreb",
+      "salary": "$175K - $200K",
+      "company": {
+        "name": "TESTR",
+        "description": "testing frontend dev skills",
+        "contactEmail": "mihaelamarson@gmail.com",
+        "contactPhone": "556 6786 6767"
+      }
+    },
+    {
+      "title": "Senior Frontend Developer",
+      "type": "Full-Time",
+      "description": "We build next gen frontend solutions for clients around the world",
+      "location": "Kutina, Sisačko-moslavačka, HRV",
+      "salary": "$175K - $200K",
+      "company": {
+        "name": "TESTR",
+        "description": "Next gen solution",
+        "contactEmail": "mihaelamarson@gmail.com",
+        "contactPhone": "0919731100"
+      },
+      "id": "a47e"
+    }
+  ]
+}
